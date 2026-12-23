@@ -1,0 +1,22 @@
+﻿              precision    recall  f1-score   support
+
+           0     0.9998    0.9998    0.9998    641210
+           1     0.9985    0.9988    0.9986     96528
+
+    accuracy                         0.9996    737738
+   macro avg     0.9992    0.9993    0.9992    737738
+weighted avg     0.9996    0.9996    0.9996    737738
+
+[[641064    146]
+ [   118  96410]]
+Bwd Packet Length Mean         0.091611
+Bwd Packet Lengthgit Std          0.089864
+Average Packet Size            0.064481
+Avg Bwd Segment Size           0.059491
+Packet Length Variance         0.055712
+Total Length of Bwd Packets    0.055002
+Bwd Packet Length Max          0.050672
+Max Packet Length              0.046242
+Destination Port               0.045163
+Packet Length Mean             0.037818
+dtype: float64
