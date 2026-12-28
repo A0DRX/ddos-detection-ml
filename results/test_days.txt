@@ -1,0 +1,24 @@
+﻿dropped: []
+              precision    recall  f1-score   support
+
+       False     0.8614    0.9997    0.9254    394777
+        True     0.9984    0.5039    0.6697    128014
+
+    accuracy                         0.8783    522791
+   macro avg     0.9299    0.7518    0.7976    522791
+weighted avg     0.8949    0.8783    0.8628    522791
+
+[[394675    102]
+ [ 63514  64500]]
+dropped: ['Destination Port']
+              precision    recall  f1-score   support
+
+       False     0.7886    0.9995    0.8816    394777
+        True     0.9919    0.1736    0.2954    128014
+
+    accuracy                         0.7973    522791
+   macro avg     0.8902    0.5866    0.5885    522791
+weighted avg     0.8384    0.7973    0.7381    522791
+
+[[394595    182]
+ [105795  22219]]
